@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-11-30T22:15:48Z",
- "last_refresh_utc": "2026-11-30 22:13:33",
+ "generated_at_utc": "2026-12-07T22:45:23Z",
+ "last_refresh_utc": "2026-12-07 22:41:49",
  "refresh_cadence": "weekly",
- "records_total": 349603,
+ "records_total": 349730,
  "sources_total": 48,
  "states": 43,
  "includes_dc": true,
@@ -17,35 +17,35 @@
  },
  "email_delivered_sources": 1,
  "npi_resolved": {
-  "count": 59809,
-  "rate_pct": 17.0
+  "count": 60388,
+  "rate_pct": 17.2
  },
- "multi_jurisdiction_npis": 7936,
- "federal_gap_overall_pct": 54.8,
+ "multi_jurisdiction_npis": 8038,
+ "federal_gap_overall_pct": 54.9,
  "tiers": [
   {
    "tier": "T1",
    "label": "Source-published NPI, NPPES-verified",
    "description": "the excluding agency printed an NPI and the CMS NPPES registry confirms the identity",
-   "count": 33855
+   "count": 34482
   },
   {
    "tier": "T2",
    "label": "Unique identity match (name+state)",
    "description": "exactly one provider in the national registry shares the normalized name and state",
-   "count": 23518
+   "count": 23550
   },
   {
    "tier": "T2a",
    "label": "Unique identity match via registered alias",
    "description": "same, matched through a registered maiden/former/dba name",
-   "count": 669
+   "count": 670
   },
   {
    "tier": "T3",
    "label": "License-number corroborated",
    "description": "the state license number on the exclusion agrees with the registry",
-   "count": 533
+   "count": 536
   },
   {
    "tier": "T4",
@@ -57,7 +57,7 @@
  "state_gaps": [
   {
    "state": "AZ",
-   "active_records": 835,
+   "active_records": 872,
    "gap_pct": 98.7,
    "source_format": "XLSX"
   },
@@ -81,8 +81,8 @@
   },
   {
    "state": "IA",
-   "active_records": 1175,
-   "gap_pct": 85.4,
+   "active_records": 1174,
+   "gap_pct": 85.3,
    "source_format": "XLSX"
   },
   {
@@ -129,14 +129,14 @@
   },
   {
    "state": "AR",
-   "active_records": 2013,
-   "gap_pct": 73.4,
+   "active_records": 2019,
+   "gap_pct": 73.5,
    "source_format": "CSV"
   },
   {
    "state": "CO",
-   "active_records": 319,
-   "gap_pct": 73.0,
+   "active_records": 320,
+   "gap_pct": 73.1,
    "source_format": "XLSX"
   },
   {
@@ -201,8 +201,8 @@
   },
   {
    "state": "NJ",
-   "active_records": 3687,
-   "gap_pct": 58.5,
+   "active_records": 3717,
+   "gap_pct": 58.7,
    "source_format": "XLSX"
   },
   {
@@ -231,20 +231,20 @@
   },
   {
    "state": "NY",
-   "active_records": 9191,
+   "active_records": 9194,
    "gap_pct": 50.5,
    "source_format": "TSV"
   },
   {
    "state": "LA",
-   "active_records": 5639,
+   "active_records": 5642,
    "gap_pct": 49.9,
    "source_format": "CSV"
   },
   {
    "state": "TX",
-   "active_records": 11976,
-   "gap_pct": 48.8,
+   "active_records": 11980,
+   "gap_pct": 48.9,
    "source_format": "XLS"
   },
   {
@@ -255,8 +255,8 @@
   },
   {
    "state": "DE",
-   "active_records": 1607,
-   "gap_pct": 36.3,
+   "active_records": 1606,
+   "gap_pct": 36.4,
    "source_format": "PDF"
   },
   {
@@ -273,7 +273,7 @@
   },
   {
    "state": "OH",
-   "active_records": 2121,
+   "active_records": 2120,
    "gap_pct": 34.1,
    "source_format": "XLSX"
   },
@@ -297,7 +297,7 @@
   },
   {
    "state": "PA",
-   "active_records": 4905,
+   "active_records": 4907,
    "gap_pct": 20.8,
    "source_format": "CSV"
   },
@@ -363,17 +363,17 @@
    "source_url": "https://dhs.arkansas.gov/dhs/portal/Exclusions/PublicSearch/",
    "source_format": "CSV",
    "update_cadence": "IRREGULAR",
-   "last_changed": "2026-11-23",
-   "records_total": 2026,
-   "records_active": 2013,
+   "last_changed": "2026-12-07",
+   "records_total": 2032,
+   "records_active": 2019,
    "organizations": 86,
-   "individuals": 1940,
+   "individuals": 1946,
    "verified_npis": 191,
    "earliest_start": null,
    "latest_start": null,
-   "multi_jurisdiction": 53,
+   "multi_jurisdiction": 54,
    "started_last_90d": 0,
-   "gap_pct": 73.4
+   "gap_pct": 73.5
   },
   {
    "state": "AZ",
@@ -381,16 +381,16 @@
    "source_url": "https://www.azahcccs.gov/Fraud/Downloads/StateExclusionSpreadsheet.xlsx",
    "source_format": "XLSX",
    "update_cadence": "MONTHLY",
-   "last_changed": "2026-11-30",
-   "records_total": 844,
-   "records_active": 835,
-   "organizations": 842,
+   "last_changed": "2026-12-07",
+   "records_total": 881,
+   "records_active": 872,
+   "organizations": 879,
    "individuals": 2,
-   "verified_npis": 320,
+   "verified_npis": 347,
    "earliest_start": "2023-09-06",
-   "latest_start": "2026-11-22",
-   "multi_jurisdiction": 14,
-   "started_last_90d": 99,
+   "latest_start": "2026-11-26",
+   "multi_jurisdiction": 16,
+   "started_last_90d": 133,
    "gap_pct": 98.7
   },
   {
@@ -404,11 +404,11 @@
    "records_active": 23548,
    "organizations": 1352,
    "individuals": 22296,
-   "verified_npis": 6283,
+   "verified_npis": 6376,
    "earliest_start": "1972-07-01",
    "latest_start": "2026-11-11",
-   "multi_jurisdiction": 1983,
-   "started_last_90d": 41,
+   "multi_jurisdiction": 2033,
+   "started_last_90d": 36,
    "gap_pct": 59.7
   },
   {
@@ -417,17 +417,17 @@
    "source_url": "https://hcpf.colorado.gov/provider-termination",
    "source_format": "XLSX",
    "update_cadence": "MONTHLY",
-   "last_changed": "2026-10-05",
-   "records_total": 337,
-   "records_active": 319,
-   "organizations": 83,
+   "last_changed": "2026-12-07",
+   "records_total": 338,
+   "records_active": 320,
+   "organizations": 84,
    "individuals": 254,
-   "verified_npis": 305,
+   "verified_npis": 306,
    "earliest_start": "2011-01-29",
    "latest_start": "2026-08-03",
    "multi_jurisdiction": 121,
    "started_last_90d": 0,
-   "gap_pct": 73.0
+   "gap_pct": 73.1
   },
   {
    "state": "CT",
@@ -473,15 +473,15 @@
    "update_cadence": "IRREGULAR",
    "last_changed": "2026-10-16",
    "records_total": 1806,
-   "records_active": 1607,
+   "records_active": 1606,
    "organizations": 87,
    "individuals": 1719,
    "verified_npis": 520,
    "earliest_start": "2007-01-19",
    "latest_start": "2026-09-17",
    "multi_jurisdiction": 424,
-   "started_last_90d": 13,
-   "gap_pct": 36.3
+   "started_last_90d": 1,
+   "gap_pct": 36.4
   },
   {
    "state": "FL",
@@ -494,10 +494,10 @@
    "records_active": 2100,
    "organizations": 1023,
    "individuals": 1080,
-   "verified_npis": 678,
+   "verified_npis": 913,
    "earliest_start": "2009-07-22",
    "latest_start": "2026-09-11",
-   "multi_jurisdiction": 227,
+   "multi_jurisdiction": 263,
    "started_last_90d": 3,
    "gap_pct": 80.8
   },
@@ -545,7 +545,7 @@
    "update_cadence": "MONTHLY",
    "last_changed": "2026-10-05",
    "records_total": 1325,
-   "records_active": 1175,
+   "records_active": 1174,
    "organizations": 257,
    "individuals": 1068,
    "verified_npis": 313,
@@ -553,7 +553,7 @@
    "latest_start": "2026-08-18",
    "multi_jurisdiction": 111,
    "started_last_90d": 0,
-   "gap_pct": 85.4
+   "gap_pct": 85.3
   },
   {
    "state": "ID",
@@ -584,11 +584,11 @@
    "records_active": 3257,
    "organizations": 563,
    "individuals": 2698,
-   "verified_npis": 912,
+   "verified_npis": 923,
    "earliest_start": "1979-04-19",
    "latest_start": "2026-11-04",
-   "multi_jurisdiction": 329,
-   "started_last_90d": 12,
+   "multi_jurisdiction": 331,
+   "started_last_90d": 11,
    "gap_pct": 67.5
   },
   {
@@ -638,11 +638,11 @@
    "records_active": 402,
    "organizations": 138,
    "individuals": 271,
-   "verified_npis": 335,
+   "verified_npis": 337,
    "earliest_start": "2004-08-05",
    "latest_start": "2026-09-18",
    "multi_jurisdiction": 103,
-   "started_last_90d": 2,
+   "started_last_90d": 1,
    "gap_pct": 77.1
   },
   {
@@ -651,16 +651,16 @@
    "source_url": "https://adverseactions.ldh.la.gov/SelSearch/SelSearch/Export",
    "source_format": "CSV",
    "update_cadence": "DAILY",
-   "last_changed": "2026-11-30",
-   "records_total": 6018,
-   "records_active": 5639,
-   "organizations": 379,
-   "individuals": 5639,
-   "verified_npis": 473,
+   "last_changed": "2026-12-07",
+   "records_total": 6023,
+   "records_active": 5642,
+   "organizations": 380,
+   "individuals": 5643,
+   "verified_npis": 477,
    "earliest_start": "1975-02-24",
-   "latest_start": "2026-11-30",
+   "latest_start": "2026-12-02",
    "multi_jurisdiction": 230,
-   "started_last_90d": 98,
+   "started_last_90d": 103,
    "gap_pct": 49.9
   },
   {
@@ -677,7 +677,7 @@
    "verified_npis": 210,
    "earliest_start": "2010-03-30",
    "latest_start": "2026-05-19",
-   "multi_jurisdiction": 50,
+   "multi_jurisdiction": 51,
    "started_last_90d": 0,
    "gap_pct": 80.1
   },
@@ -692,11 +692,11 @@
    "records_active": 1615,
    "organizations": 176,
    "individuals": 1455,
-   "verified_npis": 424,
+   "verified_npis": 426,
    "earliest_start": "1979-05-18",
    "latest_start": "2026-11-10",
-   "multi_jurisdiction": 199,
-   "started_last_90d": 7,
+   "multi_jurisdiction": 200,
+   "started_last_90d": 6,
    "gap_pct": 64.3
   },
   {
@@ -731,7 +731,7 @@
    "verified_npis": 1284,
    "earliest_start": "1981-10-28",
    "latest_start": "2026-07-08",
-   "multi_jurisdiction": 274,
+   "multi_jurisdiction": 275,
    "started_last_90d": 0,
    "gap_pct": 83.4
   },
@@ -764,7 +764,7 @@
    "records_active": 265,
    "organizations": 164,
    "individuals": 104,
-   "verified_npis": 228,
+   "verified_npis": 227,
    "earliest_start": "2011-02-03",
    "latest_start": "2026-05-07",
    "multi_jurisdiction": 85,
@@ -785,7 +785,7 @@
    "verified_npis": 154,
    "earliest_start": "2002-10-30",
    "latest_start": "2026-08-13",
-   "multi_jurisdiction": 62,
+   "multi_jurisdiction": 63,
    "started_last_90d": 0,
    "gap_pct": 61.1
   },
@@ -800,7 +800,7 @@
    "records_active": 173,
    "organizations": 4,
    "individuals": 172,
-   "verified_npis": 44,
+   "verified_npis": 45,
    "earliest_start": "2007-08-20",
    "latest_start": "2026-10-22",
    "multi_jurisdiction": 38,
@@ -836,7 +836,7 @@
    "records_active": 190,
    "organizations": 14,
    "individuals": 192,
-   "verified_npis": 59,
+   "verified_npis": 58,
    "earliest_start": "2011-12-24",
    "latest_start": "2026-08-19",
    "multi_jurisdiction": 26,
@@ -854,11 +854,11 @@
    "records_active": 1434,
    "organizations": 137,
    "individuals": 1320,
-   "verified_npis": 271,
+   "verified_npis": 273,
    "earliest_start": "2007-03-16",
    "latest_start": "2026-11-12",
    "multi_jurisdiction": 50,
-   "started_last_90d": 10,
+   "started_last_90d": 9,
    "gap_pct": 86.8
   },
   {
@@ -885,17 +885,17 @@
    "source_url": "https://www.nj.gov/comptroller/divisions/medicaid/",
    "source_format": "XLSX",
    "update_cadence": "EMAIL_REQUEST",
-   "last_changed": "2026-11-16",
-   "records_total": 4102,
-   "records_active": 3687,
-   "organizations": 187,
-   "individuals": 3915,
-   "verified_npis": 1143,
+   "last_changed": "2026-12-07",
+   "records_total": 4134,
+   "records_active": 3717,
+   "organizations": 194,
+   "individuals": 3940,
+   "verified_npis": 1150,
    "earliest_start": "1976-08-20",
-   "latest_start": "2026-11-13",
-   "multi_jurisdiction": 750,
-   "started_last_90d": 12,
-   "gap_pct": 58.5
+   "latest_start": "2026-12-03",
+   "multi_jurisdiction": 752,
+   "started_last_90d": 38,
+   "gap_pct": 58.7
   },
   {
    "state": "NV",
@@ -911,7 +911,7 @@
    "verified_npis": 772,
    "earliest_start": "2006-04-04",
    "latest_start": "2026-07-01",
-   "multi_jurisdiction": 236,
+   "multi_jurisdiction": 242,
    "started_last_90d": 0,
    "gap_pct": 57.5
   },
@@ -921,16 +921,16 @@
    "source_url": "https://apps.omig.ny.gov/exclusions/tabdelimited.aspx",
    "source_format": "TSV",
    "update_cadence": "DAILY",
-   "last_changed": "2026-11-30",
-   "records_total": 9237,
-   "records_active": 9191,
-   "organizations": 1314,
-   "individuals": 7923,
-   "verified_npis": 3245,
+   "last_changed": "2026-12-07",
+   "records_total": 9242,
+   "records_active": 9194,
+   "organizations": 1316,
+   "individuals": 7926,
+   "verified_npis": 3275,
    "earliest_start": "1982-04-30",
-   "latest_start": "2026-11-30",
-   "multi_jurisdiction": 1662,
-   "started_last_90d": 199,
+   "latest_start": "2026-12-06",
+   "multi_jurisdiction": 1676,
+   "started_last_90d": 187,
    "gap_pct": 50.5
   },
   {
@@ -939,15 +939,15 @@
    "source_url": "https://medicaid.ohio.gov/resources-for-providers/enrollment-and-support/provider-enrollment/provider-exclusion-and-suspension-list",
    "source_format": "XLSX",
    "update_cadence": "MONTHLY",
-   "last_changed": "2026-11-23",
-   "records_total": 2172,
-   "records_active": 2121,
-   "organizations": 252,
+   "last_changed": "2026-12-07",
+   "records_total": 2174,
+   "records_active": 2120,
+   "organizations": 254,
    "individuals": 1920,
-   "verified_npis": 941,
+   "verified_npis": 946,
    "earliest_start": "2005-04-20",
    "latest_start": "2026-11-09",
-   "multi_jurisdiction": 564,
+   "multi_jurisdiction": 569,
    "started_last_90d": 48,
    "gap_pct": 34.1
   },
@@ -975,16 +975,16 @@
    "source_url": "https://www.humanservices.dhs.pa.gov/Medchk/",
    "source_format": "CSV",
    "update_cadence": "DAILY",
-   "last_changed": "2026-11-23",
-   "records_total": 6754,
-   "records_active": 4905,
-   "organizations": 271,
-   "individuals": 6483,
-   "verified_npis": 1666,
+   "last_changed": "2026-12-07",
+   "records_total": 6759,
+   "records_active": 4907,
+   "organizations": 272,
+   "individuals": 6487,
+   "verified_npis": 1674,
    "earliest_start": "1957-01-21",
    "latest_start": "2026-10-20",
-   "multi_jurisdiction": 1373,
-   "started_last_90d": 17,
+   "multi_jurisdiction": 1376,
+   "started_last_90d": 19,
    "gap_pct": 20.8
   },
   {
@@ -1002,7 +1002,7 @@
    "earliest_start": "1985-08-07",
    "latest_start": "2026-10-28",
    "multi_jurisdiction": 276,
-   "started_last_90d": 12,
+   "started_last_90d": 11,
    "gap_pct": 40.5
   },
   {
@@ -1029,17 +1029,17 @@
    "source_url": "https://oig.hhsc.state.tx.us/oigportal2/Exclusions/ctl/DOW/mid/384",
    "source_format": "XLS",
    "update_cadence": "DAILY",
-   "last_changed": "2026-11-30",
-   "records_total": 13458,
-   "records_active": 11976,
-   "organizations": 528,
-   "individuals": 12930,
-   "verified_npis": 2448,
+   "last_changed": "2026-12-07",
+   "records_total": 13463,
+   "records_active": 11980,
+   "organizations": 532,
+   "individuals": 12931,
+   "verified_npis": 2459,
    "earliest_start": "1959-02-03",
    "latest_start": "2026-11-09",
-   "multi_jurisdiction": 1036,
-   "started_last_90d": 14,
-   "gap_pct": 48.8
+   "multi_jurisdiction": 1041,
+   "started_last_90d": 18,
+   "gap_pct": 48.9
   },
   {
    "state": "VT",
@@ -1118,7 +1118,7 @@
   {
    "source_id": "SAM",
    "name": "SAM.gov Exclusions Public Extract",
-   "active_records": 169089
+   "active_records": 169125
   },
   {
    "source_id": "LEIE",
@@ -1128,7 +1128,7 @@
   {
    "source_id": "FDA_DEBAR",
    "name": "FDA Debarment List (21 U.S.C. 335a)",
-   "active_records": 225
+   "active_records": 226
   },
   {
    "source_id": "FDA_CIDQ",
@@ -1138,27 +1138,27 @@
  ],
  "watchlist": {
   "definition": "NPPES-verified providers with an active exclusion from one or more states whose current NPPES practice state has not excluded them",
-  "any_state": 2308,
-  "invisible_to_federal": 1631,
+  "any_state": 2339,
+  "invisible_to_federal": 1661,
   "two_plus_states": 257,
-  "individuals": 2077,
-  "organizations": 231,
+  "individuals": 2103,
+  "organizations": 236,
   "top_practice_states": [
    {
     "state": "FL",
-    "count": 254
+    "count": 252
    },
    {
     "state": "PA",
-    "count": 118
+    "count": 117
    },
    {
     "state": "TX",
-    "count": 108
+    "count": 109
    },
    {
     "state": "NC",
-    "count": 106
+    "count": 108
    },
    {
     "state": "AZ",
@@ -1166,15 +1166,15 @@
    },
    {
     "state": "NY",
-    "count": 90
+    "count": 91
    },
    {
     "state": "OH",
-    "count": 87
+    "count": 88
    },
    {
     "state": "CA",
-    "count": 82
+    "count": 85
    }
   ]
  }
