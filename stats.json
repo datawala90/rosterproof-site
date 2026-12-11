@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-11T16:25:59Z",
- "last_refresh_utc": "2026-12-11 16:23:53",
+ "generated_at_utc": "2026-12-11T17:25:57Z",
+ "last_refresh_utc": "2026-12-11 17:19:32",
  "refresh_cadence": "weekly",
- "records_total": 349745,
+ "records_total": 349771,
  "sources_total": 48,
  "states": 43,
  "includes_dc": true,
@@ -255,8 +255,8 @@
   },
   {
    "state": "DE",
-   "active_records": 1605,
-   "gap_pct": 36.3,
+   "active_records": 1628,
+   "gap_pct": 36.4,
    "source_format": "PDF"
   },
   {
@@ -267,8 +267,8 @@
   },
   {
    "state": "KS",
-   "active_records": 213,
-   "gap_pct": 34.7,
+   "active_records": 216,
+   "gap_pct": 34.3,
    "source_format": "XLSX"
   },
   {
@@ -471,17 +471,17 @@
    "source_url": "https://medicaid.dhss.delaware.gov/provider/Home/ProgramIntegrityLanding/tabid/2102/Default.aspx",
    "source_format": "PDF",
    "update_cadence": "IRREGULAR",
-   "last_changed": "2026-10-16",
-   "records_total": 1806,
-   "records_active": 1605,
-   "organizations": 87,
-   "individuals": 1719,
+   "last_changed": "2026-12-11",
+   "records_total": 1829,
+   "records_active": 1628,
+   "organizations": 88,
+   "individuals": 1741,
    "verified_npis": 520,
    "earliest_start": "2007-01-19",
-   "latest_start": "2026-09-17",
+   "latest_start": "2026-10-14",
    "multi_jurisdiction": 424,
-   "started_last_90d": 1,
-   "gap_pct": 36.3
+   "started_last_90d": 16,
+   "gap_pct": 36.4
   },
   {
    "state": "FL",
@@ -615,17 +615,17 @@
    "source_url": "https://www.kdhe.ks.gov/509/Provider-Termination-List",
    "source_format": "XLSX",
    "update_cadence": "IRREGULAR",
-   "last_changed": "2026-10-26",
-   "records_total": 214,
-   "records_active": 213,
+   "last_changed": "2026-12-11",
+   "records_total": 217,
+   "records_active": 216,
    "organizations": 40,
-   "individuals": 174,
+   "individuals": 177,
    "verified_npis": 105,
    "earliest_start": "2010-09-30",
-   "latest_start": "2026-10-20",
+   "latest_start": "2026-11-19",
    "multi_jurisdiction": 71,
-   "started_last_90d": 8,
-   "gap_pct": 34.7
+   "started_last_90d": 10,
+   "gap_pct": 34.3
   },
   {
    "state": "KY",
