@@ -1,15 +1,15 @@
 {
- "generated_at_utc": "2026-12-11T17:25:57Z",
- "last_refresh_utc": "2026-12-11 17:19:32",
+ "generated_at_utc": "2026-12-13T21:52:06Z",
+ "last_refresh_utc": "2026-12-13 21:50:47",
  "refresh_cadence": "weekly",
- "records_total": 349771,
+ "records_total": 349775,
  "sources_total": 48,
  "states": 43,
  "includes_dc": true,
  "source_formats": {
-  "XLSX": 23,
+  "XLSX": 24,
   "PDF": 8,
-  "CSV": 8,
+  "CSV": 7,
   "HTML_TABLE": 4,
   "JSON": 3,
   "XLS": 2,
@@ -255,15 +255,15 @@
   },
   {
    "state": "DE",
-   "active_records": 1628,
-   "gap_pct": 36.4,
+   "active_records": 1627,
+   "gap_pct": 36.3,
    "source_format": "PDF"
   },
   {
    "state": "ME",
-   "active_records": 1114,
-   "gap_pct": 35.8,
-   "source_format": "CSV"
+   "active_records": 1118,
+   "gap_pct": 36.0,
+   "source_format": "XLSX"
   },
   {
    "state": "KS",
@@ -408,7 +408,7 @@
    "earliest_start": "1972-07-01",
    "latest_start": "2026-11-11",
    "multi_jurisdiction": 2033,
-   "started_last_90d": 31,
+   "started_last_90d": 29,
    "gap_pct": 59.7
   },
   {
@@ -473,7 +473,7 @@
    "update_cadence": "IRREGULAR",
    "last_changed": "2026-12-11",
    "records_total": 1829,
-   "records_active": 1628,
+   "records_active": 1627,
    "organizations": 88,
    "individuals": 1741,
    "verified_npis": 520,
@@ -481,7 +481,7 @@
    "latest_start": "2026-10-14",
    "multi_jurisdiction": 424,
    "started_last_90d": 16,
-   "gap_pct": 36.4
+   "gap_pct": 36.3
   },
   {
    "state": "FL",
@@ -703,19 +703,19 @@
    "state": "ME",
    "source_name": "MaineCare Monthly Provider Exclusion Report (PI0008-PM)",
    "source_url": "https://mainecare.maine.gov/Meex/meex.aspx",
-   "source_format": "CSV",
+   "source_format": "XLSX",
    "update_cadence": "MONTHLY",
-   "last_changed": "2026-09-02",
-   "records_total": 1114,
-   "records_active": 1114,
+   "last_changed": "2026-12-13",
+   "records_total": 1120,
+   "records_active": 1118,
    "organizations": 10,
-   "individuals": 1104,
+   "individuals": 1110,
    "verified_npis": 0,
    "earliest_start": "1980-11-05",
-   "latest_start": "2026-08-31",
+   "latest_start": "2026-10-01",
    "multi_jurisdiction": 0,
-   "started_last_90d": 0,
-   "gap_pct": 35.8
+   "started_last_90d": 4,
+   "gap_pct": 36.0
   },
   {
    "state": "MI",
@@ -1118,7 +1118,7 @@
   {
    "source_id": "SAM",
    "name": "SAM.gov Exclusions Public Extract",
-   "active_records": 169102
+   "active_records": 169090
   },
   {
    "source_id": "LEIE",
